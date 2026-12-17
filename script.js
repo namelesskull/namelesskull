@@ -14,7 +14,7 @@
       span.textContent = digit;
       container.appendChild(span);
     });
-    container.setAttribute("aria-label", "Anda pengunjung ke-" + total);
+    container.setAttribute("aria-label", "You are visitor number " + total);
   }
 
   function bumpCounter() {
@@ -32,19 +32,19 @@
 
   var seededEntries = [
     {
-      name: "Warga Net Pertama",
-      date: "17 Des 2026",
-      message: "Pertama!!! Webnya keren bang, beneran berasa tahun 1999."
+      name: "First Visitor",
+      date: "Dec 17, 2026",
+      message: "First!!! The page loaded without a segfault. Already better than expected."
     },
     {
-      name: "Anonim",
-      date: "17 Des 2026",
-      message: "Gilaaa masih ada yang bikin web kayak gini. Bookmark dulu ah."
+      name: "Anonymous Coward",
+      date: "Dec 17, 2026",
+      message: "Genuinely cannot believe someone still builds pages like this. Bookmarked, against my better judgment."
     },
     {
-      name: "Pengguna Tux",
-      date: "17 Des 2026",
-      message: "Arch btw. Salam dari terminal sebelah."
+      name: "Tux",
+      date: "Dec 17, 2026",
+      message: "Arch btw. Greetings from the terminal next door."
     }
   ];
 
@@ -70,7 +70,7 @@
     try {
       localStorage.setItem(GUESTBOOK_KEY, JSON.stringify(entries));
     } catch (err) {
-      /* storage diblokir/penuh: tampilkan tanpa simpan */
+      /* storage blocked or full: show the entry without saving */
     }
   }
 
@@ -109,7 +109,7 @@
 
   function formatDate() {
     try {
-      return new Date().toLocaleDateString("id-ID", {
+      return new Date().toLocaleDateString("en-US", {
         day: "numeric",
         month: "short",
         year: "numeric"

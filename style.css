@@ -41,7 +41,7 @@ body {
   background-attachment: fixed;
 }
 
-/* layer bintang berkelip */
+/* twinkling star layer */
 body::before {
   content: "";
   position: fixed;
